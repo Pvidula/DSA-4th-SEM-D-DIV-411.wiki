@@ -22,3 +22,6 @@ Welcome to the DSA-4th-SEM-D-DIV-411 wiki!
 7.SINGLY LINKED LIST
 
 [SINGLY LINKED LIST.txt](https://github.com/Pvidula/DSA-4th-SEM-D-DIV-411/files/11584614/SINGLY.LINKED.LIST.txt)
+
+
+
